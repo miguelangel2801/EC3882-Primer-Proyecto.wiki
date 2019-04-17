@@ -1,0 +1,6 @@
+1. [Presentación](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/wiki)
+2. [Introducción](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/wiki/Introducci%C3%B3n)
+3. [Etapa Analógica](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/wiki/Etapa-Anal%C3%B3gica)
+4. [Etapa Digital](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/wiki/Etapa-Digital)
+5. [Interfaz de Usuario](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/wiki/Interfaz-de-Usuario)
+6. [Conclusiones](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/wiki/Conclusiones)
