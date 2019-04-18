@@ -10,6 +10,8 @@ El esquema de funcionamiento del código es el siguiente:
 En la etapa de Lectura, se toman las señales de los canales analógicos, se digitalizan a 12 bits y luego los canales digitales.
 Para la lectura de Canales Analógicos usamos: 
 
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ADC.JPG)
+
 ```c
     int leerADC12_00(int var){//Leo el ADC y lo mando a una variable de 12bits
 	char error;
@@ -88,9 +90,14 @@ void acondicionartrama1(char array[]){	//Prepara el arreglo para ser enviado cum
 
 Se envían por puerto serial a razón de 115200 Baudios.
 
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/Serial.JPG)
 
 ```c 
 AS1_SendBlock(array,4,puntblock);
 ```
 
 Se espera, ya que se debe muestrear a razón de 2kHz, o 0.5ms por muestra, por lo que se debe esperar el tiempo necesario para volver a realizar el ciclo.
+
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/Interrupcion.JPG)
+
+Esta configuración activa una interrupción cada 0.5ms que realiza el proceso de lectura, almacenamiento, acondicionado y envío de los cuatro canales.
