@@ -8,6 +8,8 @@ Figura 1.
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima4.jpg)
 Figura 2.
 
+Nótese que en la figura 1 el pulso se distorsiona mientras se supone debe estar en H debido al alto ruido que aparece en la señal de entrada, como se observa en la figura 2.
+
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima5.jpg)
 Figura 3.
 
