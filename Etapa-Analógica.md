@@ -19,7 +19,7 @@ Figura 2.
 
 En la figura 3 se observa el montaje en la protoboard de ambos circuitos usados para la adquisición analógica (arriba) y digital (abajo).
 
-![Figura 3. ](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima1.png)
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima1.jpg)
 
 Figura 3.
 
