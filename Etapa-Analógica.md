@@ -17,7 +17,7 @@ De esta misma forma, para cada canal digital se dispone de dos circuitos protect
 
 Figura 2.
 
-En la figura 3 se observa el montaje en la protoboard de ambos circuitos usados para la adquisición analógica (arriba) y digital (abajo).
+En la figura 3 se observa el montaje en la protoboard de ambos circuitos usados para la adquisición analógica (arriba) y digital (abajo). Cabe destacar que en la imagen aparece un divisor de tensión a la salida de los canales analógicos. El uso de este divisor es opcional.
 
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima1.jpg)
 
