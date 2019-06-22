@@ -22,15 +22,15 @@ Figura 6.
 
 A continuación se muestran las pruebas hechas en los canales analógicos y su respectiva comparación con el osciloscopio.
 
-![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima9.jpg)
-Figura 7.
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima10.jpg)
+Figura 7.
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima9.jpg)
 Figura 8.
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima11.jpg)
 Figura 9.
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima12.jpg)
 Figura 10.
-![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima13.jpg)
-Figura 11.
 ![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima14.jpg)
+Figura 11.
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima13.jpg)
 Figura 12.
