@@ -23,3 +23,9 @@ Los botones Volt/div y Sec/div permiten el cambio de las escalas y las configura
 Cabe aclarar que las funciones encargadas de generar la interfaz gráfica se ejecutan el _Setup_ la cual es una función reservada y obligatoria en todo Sketch de Processing y que se ejecuta una vez cada vez que se corre el programa. Por otro lado el proceso de lectura y graficación se realiza en el _Draw_ que es una función que se ejecuta infinitamente mientras dure la corrida.
 
 La interfaz cuenta con 7 botones, un grid, y dos campos de texto donde se informa al usuario que escala de amplitud y tiempo está observando en la pantalla. Cada señal aparece en la pantalla con un color diferente y se puede lograr ver todas, ninguna o varias señales en la pantalla según se desee. El botón de Stop detiene la graficación y permite observar la señal capturada en el momento, luego es borrada y se reinicia el ciclo de lectura.
+
+En la figura 3 se aprecia una señal representada en la escala vertical de 1V y en la escala horizontal 0.1s.
+
+![](https://github.com/miguelangel2801/EC3882-Primer-Proyecto/blob/master/Imagenes/ima2.jpg)
+
+Figura 3.
